@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>汉语学习 · Kinesiska</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="app-body">
+
+  <!-- ── CENTER ── -->
+  <main>
+
+    <div class="card-wrapper">
+
+      <!-- FLASHCARD (ankare + glosor) -->
+      <div class="flashcard" id="flashcard" onclick="flip()">
+        <div id="tone-dot" class="tone-dot" style="display:none;"></div>
+        <div class="card-hanzi" id="card-hanzi"></div>
+        <div class="card-pinyin" id="card-pinyin"></div>
+        <div class="card-svenska" id="card-svenska" style="display:none;"></div>
+        <div class="card-pinyin" id="card-pinyin-back" style="display:none;"></div>
+        <div class="card-anchor-chip" id="card-anchor-chip" style="display:none;"></div>
+        <span class="card-hint">tryck / mellanslag för att vända</span>
+      </div>
+
+      <!-- SENTENCE VIEW -->
+      <div class="sentence-card" id="sentence-view" style="display:none;">
+        <div class="sentence-hanzi" id="sen-hanzi"></div>
+        <div class="sentence-pinyin" id="sen-pinyin"></div>
+        <button class="btn-play-big" onclick="playSound()" title="spela ljud">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <polygon points="6,4 20,12 6,20" fill="white"/>
+          </svg>
+        </button>
+        <div class="sentence-svenska" id="sen-svenska"></div>
+      </div>
+
+    </div>
+
+    <!-- ── CONTROLS ── -->
+    <div class="controls">
+
+      <!-- Ankare controls -->
+      <div id="ctrl-ankare" style="display:none; flex-direction:column; gap:10px; width:100%;">
+        <div class="btn-row">
+          <button class="btn" onclick="toggleAllCards()">vänd alla</button>
+          <button class="btn" onclick="ordnaKort()">ordna</button>
+          <button class="btn" onclick="flip()">vänd kort</button>
+        </div>
+      </div>
+
+      <!-- Glosor controls -->
+      <div id="ctrl-glosor" style="display:flex; flex-direction:column; gap:10px; width:100%;">
+        <div class="btn-row">
+          <button class="btn btn-sound" onclick="playSound()">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+              <path d="M3 6h2l3-3v10l-3-3H3V6z" fill="currentColor"/>
+              <path d="M11 5.5c1 0.8 1.5 1.6 1.5 2.5s-0.5 1.7-1.5 2.5" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            </svg>
+            ljud
+          </button>
+          <button class="btn" onclick="flip()">vänd kort</button>
+        </div>
+      </div>
+
+      <!-- Meningar controls -->
+      <div id="ctrl-meningar" style="display:none; flex-direction:column; gap:10px; width:100%;">
+        <div class="btn-row">
+          <button class="btn btn-sound" onclick="playSound()">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+              <path d="M3 6h2l3-3v10l-3-3H3V6z" fill="currentColor"/>
+              <path d="M11 5.5c1 0.8 1.5 1.6 1.5 2.5s-0.5 1.7-1.5 2.5" stroke="currentColor" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+            </svg>
+            ljud
+          </button>
+          <button class="btn" onclick="flip()">visa svenska</button>
+        </div>
+      </div>
+
+      <!-- Nav alltid synlig -->
+      <div class="btn-row">
+        <button class="btn" onclick="nav(-1)">← föregående</button>
+        <button class="btn btn-primary" onclick="nav(1)">nästa →</button>
+      </div>
+
+      <div class="progress-row">
+        <span id="progress-text-left">0 / 0</span>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+        </div>
+        <span id="progress-text-right"></span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ── ASIDE ── -->
+  <aside>
+
+    <div class="aside-module-tabs">
+      <button class="aside-module-tab" data-mode="morfem">
+        <span class="tab-icon">⚓</span>
+        <span class="tab-label">Ankare</span>
+      </button>
+      <button class="aside-module-tab active" data-mode="glosor">
+        <span class="tab-icon">字</span>
+        <span class="tab-label">Ord</span>
+      </button>
+      <button class="aside-module-tab" data-mode="meningar">
+        <span class="tab-icon">句</span>
+        <span class="tab-label">Meningar</span>
+      </button>
+    </div>
+
+    <!-- ANKARE PANEL -->
+    <div class="aside-panel" id="panel-ankare" style="display:none;">
+
+      <div class="aside-section">
+        <div class="aside-label">Urval</div>
+        <label class="radio-row">
+          <input type="radio" name="ankare-urval" value="alla" checked onchange="setAnkareUrval('alla')"> alla
+        </label>
+        <label class="radio-row">
+          <input type="radio" name="ankare-urval" value="intervall" onchange="setAnkareUrval('intervall')"> intervall
+        </label>
+        <div id="ankare-intervall" style="display:none; flex-direction:column; gap:6px; margin-top:4px;">
+          <div style="display:flex; gap:6px; align-items:center;">
+            <input class="aside-input interval-input" id="ankare-fran" type="number" min="1" placeholder="fr.o.m" />
+            <span style="font-size:12px; color:var(--text-faint);">–</span>
+            <input class="aside-input interval-input" id="ankare-tom" type="number" min="1" placeholder="t.o.m" />
+          </div>
+          <div id="ankare-intervall-info" style="font-size:11px; color:var(--text-faint);"></div>
+        </div>
+      </div>
+
+      <div class="aside-section">
+        <div class="aside-label">Ordning</div>
+        <select class="aside-select" id="ankare-ordning">
+          <option value="bok">bokens ordning</option>
+          <option value="slump">slumpmässig</option>
+        </select>
+      </div>
+
+      <div class="aside-section">
+        <div class="aside-label">Visa</div>
+        <div class="toggle-row">
+          <span>uppkomst på baksidan</span>
+          <div class="toggle" id="toggle-uppkomst"></div>
+        </div>
+      </div>
+
+      <div class="aside-keys">
+        ← → bläddra · mellanslag vänd
+      </div>
+
+    </div>
+
+    <!-- ORD PANEL -->
+    <div class="aside-panel" id="panel-glosor">
+
+      <div class="aside-section">
+        <div class="aside-label">Kapitel</div>
+        <input class="aside-input" id="filter-kapitel" placeholder="z1-z3, z5…" />
+      </div>
+
+      <div class="aside-section">
+        <div class="aside-label">Riktning</div>
+        <select class="aside-select" id="select-riktning">
+          <option value="kinesiska-svenska">kinesiska → svenska</option>
+          <option value="svenska-kinesiska">svenska → kinesiska</option>
+          <option value="blandad">blandad</option>
+        </select>
+      </div>
+
+      <div class="aside-section">
+        <div class="aside-label">Ordning</div>
+        <select class="aside-select" id="select-ordning">
+          <option value="bok">bokens ordning</option>
+          <option value="slump">slumpmässig</option>
+        </select>
+      </div>
+
+      <div class="aside-section">
+        <div class="aside-label">Visa</div>
+        <div class="toggle-row">
+          <span>pinyin på framsidan</span>
+          <div class="toggle on" id="toggle-pinyin"></div>
+        </div>
+        <div class="toggle-row" style="margin-top:8px;">
+          <span>ankarsymbol på baksidan</span>
+          <div class="toggle" id="toggle-ankar"></div>
+        </div>
+      </div>
+
+      <div class="aside-keys">
+        ← → bläddra · mellanslag vänd · p ljud
+      </div>
+
+    </div>
+
+    <!-- MENINGAR PANEL -->
+    <div class="aside-panel" id="panel-meningar" style="display:none;">
+
+      <div class="aside-section">
+        <div class="aside-label">Kapitel</div>
+        <input class="aside-input" id="filter-meningar" placeholder="z1-z3, z5…" />
+      </div>
+
+      <div class="aside-section">
+        <div class="aside-label">Ordning</div>
+        <select class="aside-select" id="meningar-ordning">
+          <option value="bok">bokens ordning</option>
+          <option value="slump">slumpmässig</option>
+        </select>
+      </div>
+
+      <div class="aside-keys">
+        ← → bläddra · p spela ljud
+      </div>
+
+    </div>
+
+  </aside>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

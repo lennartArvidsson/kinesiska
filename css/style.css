@@ -1,0 +1,619 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f5f2ec;
+  --bg-card: #fffef9;
+  --bg-aside: #efece5;
+  --text: #1a1815;
+  --text-muted: #7a7569;
+  --text-faint: #b0ab9e;
+  --accent: #8b4513;
+  --accent-light: #c8966a;
+  --border: #d4cfc4;
+  --border-light: #e8e3d8;
+  --hanzi-color: #1a1815;
+  --tone1: #2563a8;
+  --tone2: #c47d0e;
+  --tone3: #1a7a3c;
+  --tone4: #b03030;
+  --tone-neutral: #7a7569;
+  --radius: 6px;
+  --radius-lg: 12px;
+  --shadow: 0 2px 12px rgba(26,24,21,0.08);
+  --shadow-card: 0 4px 24px rgba(26,24,21,0.12);
+  --font-display: 'Noto Serif SC', serif;
+  --font-mono: 'DM Mono', monospace;
+}
+
+body {
+  font-family: var(--font-mono);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── TOP NAV removed — aside tabs handle navigation ── */
+
+/* ── LAYOUT ── */
+.app-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* ── CENTER ── */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2.5rem 2rem 1.5rem;
+  overflow-y: auto;
+}
+
+/* ── FLASHCARD ── */
+.card-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.flashcard {
+  width: 100%;
+  max-width: 480px;
+  height: 300px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 0 2rem 2rem;
+  padding-top: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.6rem;
+  cursor: pointer;
+  position: relative;
+  transition: box-shadow 0.2s, transform 0.2s;
+  user-select: none;
+}
+
+.flashcard:hover {
+  box-shadow: 0 6px 32px rgba(26,24,21,0.16);
+  transform: translateY(-1px);
+}
+
+.flashcard:active {
+  transform: translateY(0);
+}
+
+.card-hint {
+  position: absolute;
+  bottom: 10px;
+  right: 14px;
+  font-size: 10px;
+  color: var(--text-faint);
+  letter-spacing: 0.08em;
+}
+
+.card-hanzi {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 300;
+  color: var(--hanzi-color);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.card-pinyin {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.card-svenska {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 300;
+  color: var(--text);
+  text-align: center;
+}
+
+.card-anchor-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--accent);
+  border: 1px solid var(--accent-light);
+  border-radius: 20px;
+  padding: 4px 14px;
+  letter-spacing: 0.04em;
+  background: rgba(139,69,19,0.04);
+}
+
+.card-anchor-chip::before {
+  content: '⚓';
+  font-size: 10px;
+}
+
+.hidden { display: none; }
+
+/* ── TONE INDICATOR ── */
+.tone-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 4px;
+}
+.tone-1 { background: var(--tone1); }
+.tone-2 { background: var(--tone2); }
+.tone-3 { background: var(--tone3); }
+.tone-4 { background: var(--tone4); }
+.tone-0 { background: var(--tone-neutral); }
+
+/* ── CONTROLS ── */
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.btn-row {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn:hover { background: var(--bg); border-color: var(--text-muted); }
+.btn:active { transform: scale(0.98); }
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.btn-primary:hover { background: #7a3c10; border-color: #7a3c10; }
+
+.btn-sound {
+  background: var(--bg-card);
+}
+
+.btn-sound svg { flex-shrink: 0; }
+
+/* Progress */
+.progress-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  font-size: 11px;
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 2px;
+  background: var(--border-light);
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--accent-light);
+  border-radius: 1px;
+  transition: width 0.3s ease;
+}
+
+/* ── ASIDE ── */
+aside {
+  width: 260px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border);
+  background: var(--bg-aside);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Module tabs — vertical stack of large buttons */
+.aside-module-tabs {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 0.75rem 0;
+  gap: 4px;
+}
+
+.aside-module-tab {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  text-align: left;
+  width: 100%;
+}
+
+.aside-module-tab:hover {
+  background: var(--bg-card);
+  color: var(--text);
+}
+
+.aside-module-tab.active {
+  background: var(--bg-card);
+  border-color: var(--border);
+  color: var(--accent);
+  font-weight: 400;
+}
+
+.tab-icon {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.tab-label {
+  flex: 1;
+}
+
+/* Keyboard hint */
+.aside-keys {
+  font-size: 10px;
+  color: var(--text-faint);
+  letter-spacing: 0.04em;
+  line-height: 1.8;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--border-light);
+  margin-top: auto;
+}
+
+/* Radio buttons */
+.radio-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 3px 0;
+}
+
+.radio-row input[type=radio] {
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Interval inputs */
+.interval-input {
+  width: 70px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.aside-panel {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.aside-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.aside-label {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--text-faint);
+  text-transform: uppercase;
+}
+
+.aside-input,
+.aside-select {
+  width: 100%;
+  padding: 7px 9px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 300;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  color: var(--text);
+  appearance: none;
+}
+
+.aside-input:focus,
+.aside-select:focus {
+  outline: none;
+  border-color: var(--accent-light);
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--text-muted);
+}
+
+.toggle {
+  width: 34px;
+  height: 20px;
+  background: var(--border);
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.toggle.on { background: var(--accent); }
+
+.toggle::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  top: 3px;
+  left: 3px;
+  transition: left 0.2s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.toggle.on::after { left: 17px; }
+
+/* Anchor detail box */
+.anchor-detail {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.anchor-detail .anchor-symbol {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.aside-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 300;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-muted);
+}
+
+.aside-row:last-child { border-bottom: none; }
+.aside-row span:first-child { color: var(--text-faint); }
+
+/* ── SENTENCE MODE ── */
+.sentence-card {
+  width: 100%;
+  max-width: 480px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.sentence-hanzi {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 300;
+  text-align: center;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.sentence-pinyin {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+.sentence-svenska {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--text-faint);
+  font-style: italic;
+}
+
+.btn-play-big {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  box-shadow: 0 3px 12px rgba(139,69,19,0.3);
+}
+
+.btn-play-big:hover {
+  background: #7a3c10;
+  transform: scale(1.05);
+}
+
+.btn-play-big:active { transform: scale(0.97); }
+
+/* ── EMPTY STATE ── */
+.empty-state {
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 2;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 700px) {
+  aside { display: none; }
+  header { padding: 0 1rem; gap: 1rem; }
+  main { padding: 1.5rem 1rem 1rem; }
+}
+
+/* Uppkomst text on morfem back */
+#card-pinyin-back.uppkomst {
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--text-faint);
+  text-align: center;
+  max-width: 340px;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* Card resting on back side (klarat) */
+.flashcard.card-resting-back {
+  border-color: var(--accent-light);
+  box-shadow: 0 4px 24px rgba(139,69,19,0.15), inset 0 0 0 1px var(--accent-light);
+}
+
+.flashcard.card-resting-back::after {
+  content: '✓';
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-size: 13px;
+  color: var(--accent-light);
+}
+
+.flashcard.card-pinyin-side.card-resting-back::after {
+  color: rgba(255,255,255,0.6);
+}
+
+/* ── MORFEM CARD TYPOGRAPHY ── */
+
+/* Front: symbol — white card, dark text */
+.card-morfem-front {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--text);
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Back: pinyin — red card handled by .card-pinyin-side on flashcard */
+.card-morfem-back {
+  font-family: var(--font-mono);
+  font-size: 36px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  color: #fff;
+  line-height: 1.2;
+  text-align: center;
+}
+
+/* Uppkomst text on red back */
+#card-pinyin-back {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--text-muted);
+  text-align: center;
+  max-width: 340px;
+  line-height: 1.6;
+}
+
+.flashcard.card-pinyin-side #card-pinyin-back {
+  color: rgba(255,255,255,0.7);
+}
+
+/* Red card when showing pinyin back */
+.flashcard.card-pinyin-side {
+  background: #c0392b;
+  border-color: #a93226;
+  box-shadow: 0 4px 24px rgba(192,57,43,0.3);
+}
+
+.flashcard.card-pinyin-side .card-hint {
+  color: rgba(255,255,255,0.4);
+}

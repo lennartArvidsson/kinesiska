@@ -1,0 +1,962 @@
+[
+  {
+    "id": 1,
+    "svenska": "sol",
+    "pinyin": "rì",
+    "pinyin_raw": "ri4",
+    "kinesiska": "日",
+    "källa": "z1",
+    "morfem_ref": "ri",
+    "ljud": "sol.mp3"
+  },
+  {
+    "id": 2,
+    "svenska": "måne",
+    "pinyin": "yuè",
+    "pinyin_raw": "yue4",
+    "kinesiska": "月",
+    "källa": "z1",
+    "morfem_ref": "yue",
+    "ljud": "måne.mp3"
+  },
+  {
+    "id": 3,
+    "svenska": "eld",
+    "pinyin": "huǒ",
+    "pinyin_raw": "huo3",
+    "kinesiska": "火",
+    "källa": "z1",
+    "morfem_ref": "huo",
+    "ljud": "eld.mp3"
+  },
+  {
+    "id": 4,
+    "svenska": "vatten",
+    "pinyin": "shuǐ",
+    "pinyin_raw": "shui3",
+    "kinesiska": "水",
+    "källa": "z1",
+    "morfem_ref": "shui",
+    "ljud": "vatten.mp3"
+  },
+  {
+    "id": 5,
+    "svenska": "berg",
+    "pinyin": "shān",
+    "pinyin_raw": "shan1",
+    "kinesiska": "山",
+    "källa": "z1",
+    "morfem_ref": "shan",
+    "ljud": "berg.mp3"
+  },
+  {
+    "id": 6,
+    "svenska": "sten",
+    "pinyin": "shí",
+    "pinyin_raw": "shi2",
+    "kinesiska": "石",
+    "källa": "z1",
+    "morfem_ref": "shi",
+    "ljud": "sten.mp3"
+  },
+  {
+    "id": 7,
+    "svenska": "fält",
+    "pinyin": "tián",
+    "pinyin_raw": "tian2",
+    "kinesiska": "田",
+    "källa": "z1",
+    "morfem_ref": "tian",
+    "ljud": "fält.mp3"
+  },
+  {
+    "id": 8,
+    "svenska": "jord",
+    "pinyin": "tǔ",
+    "pinyin_raw": "tu3",
+    "kinesiska": "土",
+    "källa": "z1",
+    "morfem_ref": "tu",
+    "ljud": "jord.mp3"
+  },
+  {
+    "id": 9,
+    "svenska": "människa",
+    "pinyin": "rén",
+    "pinyin_raw": "ren2",
+    "kinesiska": "人",
+    "källa": "z1",
+    "morfem_ref": "ren",
+    "ljud": "människa.mp3"
+  },
+  {
+    "id": 10,
+    "svenska": "mun",
+    "pinyin": "kǒu",
+    "pinyin_raw": "kou3",
+    "kinesiska": "口",
+    "källa": "z1",
+    "morfem_ref": "kou",
+    "ljud": "mun.mp3"
+  },
+  {
+    "id": 11,
+    "svenska": "öga",
+    "pinyin": "mù",
+    "pinyin_raw": "mu4",
+    "kinesiska": "目",
+    "källa": "z1",
+    "morfem_ref": "mu",
+    "ljud": "öga.mp3"
+  },
+  {
+    "id": 12,
+    "svenska": "träd",
+    "pinyin": "mù",
+    "pinyin_raw": "mu4",
+    "kinesiska": "木",
+    "källa": "z1",
+    "morfem_ref": "mu",
+    "ljud": "träd.mp3"
+  },
+  {
+    "id": 13,
+    "svenska": "planta",
+    "pinyin": "hé",
+    "pinyin_raw": "he2",
+    "kinesiska": "禾",
+    "källa": "z1",
+    "morfem_ref": "he",
+    "ljud": "planta.mp3"
+  },
+  {
+    "id": 14,
+    "svenska": "häst",
+    "pinyin": "mǎ",
+    "pinyin_raw": "ma3",
+    "kinesiska": "马",
+    "källa": "z1",
+    "morfem_ref": "ma",
+    "ljud": "häst.mp3"
+  },
+  {
+    "id": 15,
+    "svenska": "vacker",
+    "pinyin": "měi",
+    "pinyin_raw": "mei3",
+    "kinesiska": "美",
+    "källa": "e",
+    "morfem_ref": "mei",
+    "ljud": "vacker.mp3"
+  },
+  {
+    "id": 16,
+    "svenska": "arbete",
+    "pinyin": "gōng",
+    "pinyin_raw": "gong1",
+    "kinesiska": "工",
+    "källa": "e",
+    "morfem_ref": "gong",
+    "ljud": "arbete.mp3"
+  },
+  {
+    "id": 17,
+    "svenska": "arbetare",
+    "pinyin": "gōngrén",
+    "pinyin_raw": "gong1ren2",
+    "kinesiska": "工人",
+    "källa": "eg1",
+    "morfem_ref": "",
+    "ljud": "arbetare.mp3"
+  },
+  {
+    "id": 18,
+    "svenska": "vulkan",
+    "pinyin": "huǒshān",
+    "pinyin_raw": "huo3shan1",
+    "kinesiska": "火山",
+    "källa": "eg1",
+    "morfem_ref": "",
+    "ljud": "vulkan.mp3"
+  },
+  {
+    "id": 19,
+    "svenska": "kylskåp",
+    "pinyin": "diànbīngxiāng",
+    "pinyin_raw": "dian4bing1xiang1",
+    "kinesiska": "电冰箱",
+    "källa": "eg1",
+    "morfem_ref": "",
+    "ljud": "kylskåp.mp3"
+  },
+  {
+    "id": 20,
+    "svenska": "ett",
+    "pinyin": "yī",
+    "pinyin_raw": "yi1",
+    "kinesiska": "一",
+    "källa": "z1",
+    "morfem_ref": "yi",
+    "ljud": "ett.mp3"
+  },
+  {
+    "id": 21,
+    "svenska": "två",
+    "pinyin": "èr",
+    "pinyin_raw": "er4",
+    "kinesiska": "二",
+    "källa": "z1",
+    "morfem_ref": "er",
+    "ljud": "två.mp3"
+  },
+  {
+    "id": 22,
+    "svenska": "tre",
+    "pinyin": "sān",
+    "pinyin_raw": "san1",
+    "kinesiska": "三",
+    "källa": "z1",
+    "morfem_ref": "san",
+    "ljud": "tre.mp3"
+  },
+  {
+    "id": 23,
+    "svenska": "fyra",
+    "pinyin": "sì",
+    "pinyin_raw": "si4",
+    "kinesiska": "四",
+    "källa": "z1",
+    "morfem_ref": "si",
+    "ljud": "fyra.mp3"
+  },
+  {
+    "id": 24,
+    "svenska": "fem",
+    "pinyin": "wǔ",
+    "pinyin_raw": "wu3",
+    "kinesiska": "五",
+    "källa": "z1",
+    "morfem_ref": "wu",
+    "ljud": "fem.mp3"
+  },
+  {
+    "id": 25,
+    "svenska": "sex",
+    "pinyin": "liù",
+    "pinyin_raw": "liu4",
+    "kinesiska": "六",
+    "källa": "z1",
+    "morfem_ref": "liu",
+    "ljud": "sex.mp3"
+  },
+  {
+    "id": 26,
+    "svenska": "sju",
+    "pinyin": "qī",
+    "pinyin_raw": "qi1",
+    "kinesiska": "七",
+    "källa": "z1",
+    "morfem_ref": "qi",
+    "ljud": "sju.mp3"
+  },
+  {
+    "id": 27,
+    "svenska": "åtta",
+    "pinyin": "bā",
+    "pinyin_raw": "ba1",
+    "kinesiska": "八",
+    "källa": "z1",
+    "morfem_ref": "ba",
+    "ljud": "åtta.mp3"
+  },
+  {
+    "id": 28,
+    "svenska": "nio",
+    "pinyin": "jiǔ",
+    "pinyin_raw": "jiu3",
+    "kinesiska": "九",
+    "källa": "z1",
+    "morfem_ref": "jiu",
+    "ljud": "nio.mp3"
+  },
+  {
+    "id": 29,
+    "svenska": "tio",
+    "pinyin": "shí",
+    "pinyin_raw": "shi2",
+    "kinesiska": "十",
+    "källa": "z1",
+    "morfem_ref": "shi",
+    "ljud": "tio.mp3"
+  },
+  {
+    "id": 30,
+    "svenska": "du",
+    "pinyin": "nǐ",
+    "pinyin_raw": "ni3",
+    "kinesiska": "你",
+    "källa": "z2",
+    "morfem_ref": "ni",
+    "ljud": "du.mp3"
+  },
+  {
+    "id": 31,
+    "svenska": "bra",
+    "pinyin": "hǎo",
+    "pinyin_raw": "hao3",
+    "kinesiska": "好",
+    "källa": "z2",
+    "morfem_ref": "hao",
+    "ljud": "bra.mp3"
+  },
+  {
+    "id": 32,
+    "svenska": "jag",
+    "pinyin": "wǒ",
+    "pinyin_raw": "wo3",
+    "kinesiska": "我",
+    "källa": "z2",
+    "morfem_ref": "wo",
+    "ljud": "jag.mp3"
+  },
+  {
+    "id": 33,
+    "svenska": "heter",
+    "pinyin": "jiào",
+    "pinyin_raw": "jiao4",
+    "kinesiska": "叫",
+    "källa": "z2",
+    "morfem_ref": "jiao",
+    "ljud": "heter.mp3"
+  },
+  {
+    "id": 34,
+    "svenska": "är",
+    "pinyin": "shì",
+    "pinyin_raw": "shi4",
+    "kinesiska": "是",
+    "källa": "z2",
+    "morfem_ref": "shi",
+    "ljud": "är.mp3"
+  },
+  {
+    "id": 35,
+    "svenska": "Sverige",
+    "pinyin": "Ruìdiǎn",
+    "pinyin_raw": "Rui4dian3",
+    "kinesiska": "瑞典",
+    "källa": "z2",
+    "morfem_ref": "",
+    "ljud": "Sverige.mp3"
+  },
+  {
+    "id": 36,
+    "svenska": "lycklig",
+    "pinyin": "ruì",
+    "pinyin_raw": "rui4",
+    "kinesiska": "瑞",
+    "källa": "z2",
+    "morfem_ref": "rui",
+    "ljud": "lycklig.mp3"
+  },
+  {
+    "id": 37,
+    "svenska": "lag",
+    "pinyin": "diǎn",
+    "pinyin_raw": "dian3",
+    "kinesiska": "典",
+    "källa": "z2",
+    "morfem_ref": "dian",
+    "ljud": "lag.mp3"
+  },
+  {
+    "id": 38,
+    "svenska": "svensk",
+    "pinyin": "Ruìdiǎnrén",
+    "pinyin_raw": "Rui4dian3ren2",
+    "kinesiska": "瑞典人",
+    "källa": "z2",
+    "morfem_ref": "",
+    "ljud": "svensk.mp3"
+  },
+  {
+    "id": 39,
+    "svenska": "mycket",
+    "pinyin": "hěn",
+    "pinyin_raw": "hen3",
+    "kinesiska": "很",
+    "källa": "z3",
+    "morfem_ref": "hen",
+    "ljud": "mycket.mp3"
+  },
+  {
+    "id": 40,
+    "svenska": "frågepartikel (ja/nej-fråga)",
+    "pinyin": "ma",
+    "pinyin_raw": "ma",
+    "kinesiska": "吗",
+    "källa": "z3",
+    "morfem_ref": "ma",
+    "ljud": "frågepartikel ja-nej.mp3"
+  },
+  {
+    "id": 41,
+    "svenska": "ni (hövligt)",
+    "pinyin": "nín",
+    "pinyin_raw": "nin2",
+    "kinesiska": "您",
+    "källa": "z3",
+    "morfem_ref": "nin",
+    "ljud": "ni hövligt.mp3"
+  },
+  {
+    "id": 42,
+    "svenska": "frågepartikel (uppföljning)",
+    "pinyin": "ne",
+    "pinyin_raw": "ne",
+    "kinesiska": "呢",
+    "källa": "z3",
+    "morfem_ref": "ne",
+    "ljud": "frågepartikel uppföljning.mp3"
+  },
+  {
+    "id": 43,
+    "svenska": "också",
+    "pinyin": "yě",
+    "pinyin_raw": "ye3",
+    "kinesiska": "也",
+    "källa": "z3",
+    "morfem_ref": "ye",
+    "ljud": "också.mp3"
+  },
+  {
+    "id": 44,
+    "svenska": "tack",
+    "pinyin": "xièxie",
+    "pinyin_raw": "xie4xie",
+    "kinesiska": "谢谢",
+    "källa": "z3",
+    "morfem_ref": "xie",
+    "ljud": "tack.mp3"
+  },
+  {
+    "id": 45,
+    "svenska": "hejdå",
+    "pinyin": "zàijiàn",
+    "pinyin_raw": "zai4jian4",
+    "kinesiska": "再见",
+    "källa": "z3",
+    "morfem_ref": "",
+    "ljud": "hejdå.mp3"
+  },
+  {
+    "id": 46,
+    "svenska": "år/ålder",
+    "pinyin": "suì",
+    "pinyin_raw": "sui4",
+    "kinesiska": "岁",
+    "källa": "z4",
+    "morfem_ref": "sui",
+    "ljud": "år ålder.mp3"
+  },
+  {
+    "id": 47,
+    "svenska": "vad",
+    "pinyin": "shénme",
+    "pinyin_raw": "shen2me",
+    "kinesiska": "什么",
+    "källa": "z4",
+    "morfem_ref": "",
+    "ljud": "vad.mp3"
+  },
+  {
+    "id": 48,
+    "svenska": "stor",
+    "pinyin": "dà",
+    "pinyin_raw": "da4",
+    "kinesiska": "大",
+    "källa": "z4",
+    "morfem_ref": "da",
+    "ljud": "stor.mp3"
+  },
+  {
+    "id": 49,
+    "svenska": "hur stor (>10 år)",
+    "pinyin": "duōdà",
+    "pinyin_raw": "duo1da4",
+    "kinesiska": "多大",
+    "källa": "z4",
+    "morfem_ref": "",
+    "ljud": "hur stor.mp3"
+  },
+  {
+    "id": 50,
+    "svenska": "hur många år (<10 år)",
+    "pinyin": "jǐsuì",
+    "pinyin_raw": "ji3sui4",
+    "kinesiska": "几岁",
+    "källa": "z4",
+    "morfem_ref": "",
+    "ljud": "hur många år.mp3"
+  },
+  {
+    "id": 51,
+    "svenska": "hur många (<10)",
+    "pinyin": "jǐ",
+    "pinyin_raw": "ji3",
+    "kinesiska": "几",
+    "källa": "z4",
+    "morfem_ref": "ji",
+    "ljud": "hur många.mp3"
+  },
+  {
+    "id": 52,
+    "svenska": "bor",
+    "pinyin": "zhù",
+    "pinyin_raw": "zhu4",
+    "kinesiska": "住",
+    "källa": "z5",
+    "morfem_ref": "zhu",
+    "ljud": "bor.mp3"
+  },
+  {
+    "id": 53,
+    "svenska": "var/vart",
+    "pinyin": "nǎr",
+    "pinyin_raw": "na3r",
+    "kinesiska": "哪儿",
+    "källa": "z5",
+    "morfem_ref": "",
+    "ljud": "var vart.mp3"
+  },
+  {
+    "id": 54,
+    "svenska": "i/på/finnas/till",
+    "pinyin": "zài",
+    "pinyin_raw": "zai4",
+    "kinesiska": "在",
+    "källa": "z5",
+    "morfem_ref": "zai",
+    "ljud": "i på finnas till.mp3"
+  },
+  {
+    "id": 55,
+    "svenska": "Kina",
+    "pinyin": "Zhōngguó",
+    "pinyin_raw": "Zhong1guo2",
+    "kinesiska": "中国",
+    "källa": "z5",
+    "morfem_ref": "",
+    "ljud": "Kina.mp3"
+  },
+  {
+    "id": 56,
+    "svenska": "Peking",
+    "pinyin": "Běijīng",
+    "pinyin_raw": "Bei3jing1",
+    "kinesiska": "北京",
+    "källa": "z5",
+    "morfem_ref": "",
+    "ljud": "Peking.mp3"
+  },
+  {
+    "id": 57,
+    "svenska": "denna",
+    "pinyin": "zhè",
+    "pinyin_raw": "zhe4",
+    "kinesiska": "这",
+    "källa": "z5",
+    "morfem_ref": "zhe",
+    "ljud": "denna.mp3"
+  },
+  {
+    "id": 58,
+    "svenska": "instämmer",
+    "pinyin": "duì",
+    "pinyin_raw": "dui4",
+    "kinesiska": "对",
+    "källa": "z5",
+    "morfem_ref": "dui",
+    "ljud": "instämmer.mp3"
+  },
+  {
+    "id": 59,
+    "svenska": "har/finns",
+    "pinyin": "yǒu",
+    "pinyin_raw": "you3",
+    "kinesiska": "有",
+    "källa": "z6",
+    "morfem_ref": "you",
+    "ljud": "har finns.mp3"
+  },
+  {
+    "id": 60,
+    "svenska": "familj/hem",
+    "pinyin": "jiā",
+    "pinyin_raw": "jia1",
+    "kinesiska": "家",
+    "källa": "z6",
+    "morfem_ref": "jia",
+    "ljud": "familj hem.mp3"
+  },
+  {
+    "id": 61,
+    "svenska": "pappa",
+    "pinyin": "bàba",
+    "pinyin_raw": "ba4ba",
+    "kinesiska": "爸爸",
+    "källa": "z6",
+    "morfem_ref": "ba",
+    "ljud": "pappa.mp3"
+  },
+  {
+    "id": 62,
+    "svenska": "mamma",
+    "pinyin": "māma",
+    "pinyin_raw": "ma1ma",
+    "kinesiska": "妈妈",
+    "källa": "z6",
+    "morfem_ref": "ma",
+    "ljud": "mamma.mp3"
+  },
+  {
+    "id": 63,
+    "svenska": "storebror",
+    "pinyin": "gēge",
+    "pinyin_raw": "ge1ge",
+    "kinesiska": "哥哥",
+    "källa": "z6",
+    "morfem_ref": "ge",
+    "ljud": "storebror.mp3"
+  },
+  {
+    "id": 64,
+    "svenska": "lillasyster",
+    "pinyin": "mèimei",
+    "pinyin_raw": "mei4mei",
+    "kinesiska": "妹妹",
+    "källa": "z6",
+    "morfem_ref": "mei",
+    "ljud": "lillasyster.mp3"
+  },
+  {
+    "id": 65,
+    "svenska": "och/harmoni/fred",
+    "pinyin": "hé",
+    "pinyin_raw": "he2",
+    "kinesiska": "和",
+    "källa": "z6",
+    "morfem_ref": "he",
+    "ljud": "och harmoni fred.mp3"
+  },
+  {
+    "id": 66,
+    "svenska": "två (med måttsord)",
+    "pinyin": "liǎng",
+    "pinyin_raw": "liang3",
+    "kinesiska": "两",
+    "källa": "z6",
+    "morfem_ref": "liang",
+    "ljud": "två med måttsord.mp3"
+  },
+  {
+    "id": 67,
+    "svenska": "det där",
+    "pinyin": "nà",
+    "pinyin_raw": "na4",
+    "kinesiska": "那",
+    "källa": "z7",
+    "morfem_ref": "na",
+    "ljud": "det där.mp3"
+  },
+  {
+    "id": 68,
+    "svenska": "genitivpartikel",
+    "pinyin": "de",
+    "pinyin_raw": "de",
+    "kinesiska": "的",
+    "källa": "z7",
+    "morfem_ref": "de",
+    "ljud": "genitivpartikel.mp3"
+  },
+  {
+    "id": 69,
+    "svenska": "din",
+    "pinyin": "nǐde",
+    "pinyin_raw": "ni3de",
+    "kinesiska": "你的",
+    "källa": "z7",
+    "morfem_ref": "",
+    "ljud": "din.mp3"
+  },
+  {
+    "id": 70,
+    "svenska": "min",
+    "pinyin": "wǒde",
+    "pinyin_raw": "wo3de",
+    "kinesiska": "我的",
+    "källa": "z7",
+    "morfem_ref": "",
+    "ljud": "min.mp3"
+  },
+  {
+    "id": 71,
+    "svenska": "skola",
+    "pinyin": "xuéxiào",
+    "pinyin_raw": "xue2xiao4",
+    "kinesiska": "学校",
+    "källa": "z7",
+    "morfem_ref": "",
+    "ljud": "skola.mp3"
+  },
+  {
+    "id": 72,
+    "svenska": "nej/inte",
+    "pinyin": "bù",
+    "pinyin_raw": "bu4",
+    "kinesiska": "不",
+    "källa": "z7",
+    "morfem_ref": "bu",
+    "ljud": "nej inte.mp3"
+  },
+  {
+    "id": 73,
+    "svenska": "liten/små",
+    "pinyin": "xiǎo",
+    "pinyin_raw": "xiao3",
+    "kinesiska": "小",
+    "källa": "z7",
+    "morfem_ref": "xiao",
+    "ljud": "liten små.mp3"
+  },
+  {
+    "id": 74,
+    "svenska": "ni (plural)",
+    "pinyin": "nǐmen",
+    "pinyin_raw": "ni3men",
+    "kinesiska": "你们",
+    "källa": "z8",
+    "morfem_ref": "",
+    "ljud": "ni plural.mp3"
+  },
+  {
+    "id": 75,
+    "svenska": "klass",
+    "pinyin": "bān",
+    "pinyin_raw": "ban1",
+    "kinesiska": "班",
+    "källa": "z8",
+    "morfem_ref": "ban",
+    "ljud": "klass.mp3"
+  },
+  {
+    "id": 76,
+    "svenska": "många/mycket",
+    "pinyin": "duō",
+    "pinyin_raw": "duo1",
+    "kinesiska": "多",
+    "källa": "z8",
+    "morfem_ref": "duo",
+    "ljud": "många mycket.mp3"
+  },
+  {
+    "id": 77,
+    "svenska": "få/lite",
+    "pinyin": "shǎo",
+    "pinyin_raw": "shao3",
+    "kinesiska": "少",
+    "källa": "z8",
+    "morfem_ref": "shao",
+    "ljud": "få lite.mp3"
+  },
+  {
+    "id": 78,
+    "svenska": "hur mycket/hur många (>10)",
+    "pinyin": "duōshao",
+    "pinyin_raw": "duo1shao",
+    "kinesiska": "多少",
+    "källa": "z8",
+    "morfem_ref": "",
+    "ljud": "hur mycket hur många.mp3"
+  },
+  {
+    "id": 79,
+    "svenska": "allmänt måttsord",
+    "pinyin": "gè",
+    "pinyin_raw": "ge4",
+    "kinesiska": "个",
+    "källa": "z8",
+    "morfem_ref": "ge",
+    "ljud": "allmänt måttsord.mp3"
+  },
+  {
+    "id": 80,
+    "svenska": "elev/student",
+    "pinyin": "xuésheng",
+    "pinyin_raw": "xue2sheng",
+    "kinesiska": "学生",
+    "källa": "z8",
+    "morfem_ref": "",
+    "ljud": "elev student.mp3"
+  },
+  {
+    "id": 81,
+    "svenska": "vi",
+    "pinyin": "wǒmen",
+    "pinyin_raw": "wo3men",
+    "kinesiska": "我们",
+    "källa": "z8",
+    "morfem_ref": "",
+    "ljud": "vi.mp3"
+  },
+  {
+    "id": 82,
+    "svenska": "man",
+    "pinyin": "nán",
+    "pinyin_raw": "nan2",
+    "kinesiska": "男",
+    "källa": "z8",
+    "morfem_ref": "nan",
+    "ljud": "man.mp3"
+  },
+  {
+    "id": 83,
+    "svenska": "kvinna",
+    "pinyin": "nǚ",
+    "pinyin_raw": "nü3",
+    "kinesiska": "女",
+    "källa": "z8",
+    "morfem_ref": "nü",
+    "ljud": "kvinna.mp3"
+  },
+  {
+    "id": 84,
+    "svenska": "gå/åka till",
+    "pinyin": "qù",
+    "pinyin_raw": "qu4",
+    "kinesiska": "去",
+    "källa": "z9",
+    "morfem_ref": "qu",
+    "ljud": "gå åka till.mp3"
+  },
+  {
+    "id": 85,
+    "svenska": "kinesiska (språk)",
+    "pinyin": "Zhōngwén",
+    "pinyin_raw": "zhong1wen2",
+    "kinesiska": "中文",
+    "källa": "z9",
+    "morfem_ref": "",
+    "ljud": "kinesiska.mp3"
+  },
+  {
+    "id": 86,
+    "svenska": "ha lektion",
+    "pinyin": "shàngkè",
+    "pinyin_raw": "shang4ke4",
+    "kinesiska": "上课",
+    "källa": "z9",
+    "morfem_ref": "",
+    "ljud": "ha lektion.mp3"
+  },
+  {
+    "id": 87,
+    "svenska": "ha lektion i...",
+    "pinyin": "shàng...kè",
+    "pinyin_raw": "shang4...ke4",
+    "kinesiska": "上...课",
+    "källa": "z9",
+    "morfem_ref": "",
+    "ljud": "ha lektion i.mp3"
+  },
+  {
+    "id": 88,
+    "svenska": "klockan...",
+    "pinyin": "diǎn",
+    "pinyin_raw": "dian3",
+    "kinesiska": "点",
+    "källa": "z10",
+    "morfem_ref": "dian",
+    "ljud": "klockan.mp3"
+  },
+  {
+    "id": 89,
+    "svenska": "halv",
+    "pinyin": "bàn",
+    "pinyin_raw": "ban4",
+    "kinesiska": "半",
+    "källa": "z10",
+    "morfem_ref": "ban",
+    "ljud": "halv.mp3"
+  },
+  {
+    "id": 90,
+    "svenska": "minut",
+    "pinyin": "fēn",
+    "pinyin_raw": "fen1",
+    "kinesiska": "分",
+    "källa": "z10",
+    "morfem_ref": "fen",
+    "ljud": "minut.mp3"
+  },
+  {
+    "id": 91,
+    "svenska": "idag",
+    "pinyin": "jīntiān",
+    "pinyin_raw": "jin1tian1",
+    "kinesiska": "今天",
+    "källa": "z10",
+    "morfem_ref": "",
+    "ljud": "idag.mp3"
+  },
+  {
+    "id": 92,
+    "svenska": "kvart",
+    "pinyin": "kè",
+    "pinyin_raw": "ke4",
+    "kinesiska": "刻",
+    "källa": "z10",
+    "morfem_ref": "ke",
+    "ljud": "kvart.mp3"
+  },
+  {
+    "id": 93,
+    "svenska": "nu",
+    "pinyin": "xiànzài",
+    "pinyin_raw": "xian4zai4",
+    "kinesiska": "现在",
+    "källa": "z10",
+    "morfem_ref": "",
+    "ljud": "nu.mp3"
+  },
+  {
+    "id": 94,
+    "svenska": "engelska",
+    "pinyin": "Yīngwén",
+    "pinyin_raw": "Ying1wen2",
+    "kinesiska": "英文",
+    "källa": "z10",
+    "morfem_ref": "",
+    "ljud": "engelska.mp3"
+  },
+  {
+    "id": 95,
+    "svenska": "eftermiddag",
+    "pinyin": "xiàwǔ",
+    "pinyin_raw": "xia4wu3",
+    "kinesiska": "下午",
+    "källa": "z10",
+    "morfem_ref": "",
+    "ljud": "eftermiddag.mp3"
+  },
+  {
+    "id": 96,
+    "svenska": "ha skola/skolan börjar",
+    "pinyin": "shàngxué",
+    "pinyin_raw": "shang4xue2",
+    "kinesiska": "上学",
+    "källa": "z10",
+    "morfem_ref": "",
+    "ljud": "ha skola.mp3"
+  }
+]

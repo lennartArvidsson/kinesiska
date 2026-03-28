@@ -1,0 +1,419 @@
+[
+  {
+    "id": "ri",
+    "pinyin_raw": "ri",
+    "symbol": "apelsin",
+    "initial": "r",
+    "initial_plats": "Raksta",
+    "final": "i",
+    "final_objekt": "flugsvamp"
+  },
+  {
+    "id": "yue",
+    "pinyin_raw": "yue",
+    "symbol": "krok",
+    "initial": "null",
+    "initial_plats": "Hönsan i Hedemora",
+    "final": "ue",
+    "final_objekt": "näsduk"
+  },
+  {
+    "id": "huo",
+    "pinyin_raw": "huo",
+    "symbol": "periskop",
+    "initial": "h",
+    "initial_plats": "Husby bygdegård",
+    "final": "uo",
+    "final_objekt": "ubåt"
+  },
+  {
+    "id": "shui",
+    "pinyin_raw": "shui",
+    "symbol": "vattenglas",
+    "initial": "sh",
+    "initial_plats": "Töteboda (morbror Jeans villa)",
+    "final": "ui",
+    "final_objekt": "huvudledsskylt"
+  },
+  {
+    "id": "shan",
+    "pinyin_raw": "shan",
+    "symbol": "kotte",
+    "initial": "sh",
+    "initial_plats": "Töteboda (morbror Jeans villa)",
+    "final": "an",
+    "final_objekt": "ananas"
+  },
+  {
+    "id": "shi",
+    "pinyin_raw": "shi",
+    "symbol": "pärlhalsband",
+    "initial": "sh",
+    "initial_plats": "Töteboda (morbror Jeans villa)",
+    "final": "i",
+    "final_objekt": "flugsvamp"
+  },
+  {
+    "id": "tian",
+    "pinyin_raw": "tian",
+    "symbol": "grästuva",
+    "initial": "t",
+    "initial_plats": "Tibbleskolan",
+    "final": "ian",
+    "final_objekt": "mynt"
+  },
+  {
+    "id": "tu",
+    "pinyin_raw": "tu",
+    "symbol": "bok",
+    "initial": "t",
+    "initial_plats": "Tibbleskolan",
+    "final": "u",
+    "final_objekt": "varg"
+  },
+  {
+    "id": "ren",
+    "pinyin_raw": "ren",
+    "symbol": "stövel",
+    "initial": "r",
+    "initial_plats": "Raksta",
+    "final": "en",
+    "final_objekt": "en-träd"
+  },
+  {
+    "id": "kou",
+    "pinyin_raw": "kou",
+    "symbol": "borste",
+    "initial": "k",
+    "initial_plats": "Kefalonien",
+    "final": "ou",
+    "final_objekt": "oxe"
+  },
+  {
+    "id": "mu",
+    "pinyin_raw": "mu",
+    "symbol": "korv",
+    "initial": "m",
+    "initial_plats": "Mammas lägenhet på Södermalm",
+    "final": "u",
+    "final_objekt": "varg"
+  },
+  {
+    "id": "he",
+    "pinyin_raw": "he",
+    "symbol": "banan",
+    "initial": "h",
+    "initial_plats": "Husby bygdegård",
+    "final": "e",
+    "final_objekt": "elefant"
+  },
+  {
+    "id": "ma",
+    "pinyin_raw": "ma",
+    "symbol": "stenåldersyxa",
+    "initial": "m",
+    "initial_plats": "Mammas lägenhet på Södermalm",
+    "final": "a",
+    "final_objekt": "tand"
+  },
+  {
+    "id": "yi",
+    "pinyin_raw": "yi",
+    "symbol": "drink",
+    "initial": "null",
+    "initial_plats": "Hönsan i Hedemora",
+    "final": "i",
+    "final_objekt": "flugsvamp"
+  },
+  {
+    "id": "er",
+    "pinyin_raw": "er",
+    "symbol": "ägg",
+    "initial": "null",
+    "initial_plats": "Hönsan i Hedemora",
+    "final": "er",
+    "final_objekt": "örn"
+  },
+  {
+    "id": "san",
+    "pinyin_raw": "san",
+    "symbol": "blomkruka",
+    "initial": "s",
+    "initial_plats": "Simrishamnsvägen i Björkhagen",
+    "final": "an",
+    "final_objekt": "ananas"
+  },
+  {
+    "id": "si",
+    "pinyin_raw": "si",
+    "symbol": "spånkorg",
+    "initial": "s",
+    "initial_plats": "Simrishamnsvägen i Björkhagen",
+    "final": "i",
+    "final_objekt": "flugsvamp",
+    "uppkomst": "Vi kommer in i lägenheten och upptäcker drivor av svamp i hallen. Underst i högen hittar vi en spånkorg"
+  },
+  {
+    "id": "wu",
+    "pinyin_raw": "wu",
+    "symbol": "livboj",
+    "initial": "null",
+    "initial_plats": "Hönsan i Hedemora",
+    "final": "u",
+    "final_objekt": "varg"
+  },
+  {
+    "id": "liu",
+    "pinyin_raw": "liu",
+    "symbol": "pendel",
+    "initial": "l",
+    "initial_plats": "Lasses lägenhet på Södermalm",
+    "final": "iou",
+    "final_objekt": "jojo"
+  },
+  {
+    "id": "qi",
+    "pinyin_raw": "qi",
+    "symbol": "salvtub",
+    "initial": "q",
+    "initial_plats": "Skogstjärnen Dräcke",
+    "final": "i",
+    "final_objekt": "flugsvamp",
+    "uppkomst": "Vi ska bada i Dräcke och går barfota och trampar på svampar. Mot fotsvamp tar man salva ur en salvtub"
+  },
+  {
+    "id": "ba",
+    "pinyin_raw": "ba",
+    "symbol": "haj",
+    "initial": "b",
+    "initial_plats": "Badhuset i Hedemora",
+    "final": "a",
+    "final_objekt": "tand"
+  },
+  {
+    "id": "jiu",
+    "pinyin_raw": "jiu",
+    "symbol": "pappersflygplan",
+    "initial": "j",
+    "initial_plats": "Jan och Warjas hus i Örebro",
+    "final": "iou",
+    "final_objekt": "jojo",
+    "uppkomst": "Jan leker med en jojo från balkongen och jag försöker pricka den med ett pappersflygplan"
+  },
+  {
+    "id": "shi10",
+    "pinyin_raw": "shi",
+    "symbol": "pärlhalsband",
+    "initial": "sh",
+    "initial_plats": "Töteboda (morbror Jeans villa)",
+    "final": "i",
+    "final_objekt": "flugsvamp"
+  },
+  {
+    "id": "hen",
+    "pinyin_raw": "hen",
+    "symbol": "biljett",
+    "initial": "h",
+    "initial_plats": "Husby bygdegård",
+    "final": "en",
+    "final_objekt": "en-träd"
+  },
+  {
+    "id": "nin",
+    "pinyin_raw": "nin",
+    "symbol": "sko",
+    "initial": "n",
+    "initial_plats": "Näsbydalsskolan i Täby",
+    "final": "in",
+    "final_objekt": "flugsvamp",
+    "uppkomst": "Bassängen vid innergården innehåller massor med svamp som liknar gamla skor"
+  },
+  {
+    "id": "ne",
+    "pinyin_raw": "ne",
+    "symbol": "sly",
+    "initial": "n",
+    "initial_plats": "Näsbydalsskolan i Täby",
+    "final": "e",
+    "final_objekt": "elefant"
+  },
+  {
+    "id": "ye",
+    "pinyin_raw": "ye",
+    "symbol": "fågelbo",
+    "initial": "null",
+    "initial_plats": "Hönsan i Hedemora",
+    "final": "e",
+    "final_objekt": "elefant",
+    "uppkomst": "En elefant vid Hönsan stöter till ett träd så att ett fågelbo ramlar ner"
+  },
+  {
+    "id": "xie",
+    "pinyin_raw": "xie",
+    "symbol": "provrör",
+    "initial": "x",
+    "initial_plats": "Kemisalen i Nybodaskolan i Solna",
+    "final": "ie",
+    "final_objekt": "snigel",
+    "uppkomst": "I kemisalen finns ett provrör med en snigel"
+  },
+  {
+    "id": "zai",
+    "pinyin_raw": "zai",
+    "symbol": "pizzabit",
+    "initial": "z",
+    "initial_plats": "Centrumpizzerian i Hedemora",
+    "final": "ai",
+    "final_objekt": "kniv"
+  },
+  {
+    "id": "jian",
+    "pinyin_raw": "jian",
+    "symbol": "tärning",
+    "initial": "j",
+    "initial_plats": "Jan och Warjas hus i Örebro",
+    "final": "ian",
+    "final_objekt": "mynt",
+    "uppkomst": "Warja vinner ett mynt när hon spelar tärning med mig"
+  },
+  {
+    "id": "shen",
+    "pinyin_raw": "shen",
+    "symbol": "blåmes",
+    "initial": "sh",
+    "initial_plats": "Töteboda (morbror Jeans villa)",
+    "final": "en",
+    "final_objekt": "en-träd",
+    "uppkomst": "Nere vid tomtgränsen finns en en-buske med massor av blåmesar"
+  },
+  {
+    "id": "me",
+    "pinyin_raw": "me",
+    "symbol": "vinglas av kristall",
+    "initial": "m",
+    "initial_plats": "Mammas lägenhet på Södermalm",
+    "final": "e",
+    "final_objekt": "elefant"
+  },
+  {
+    "id": "duo",
+    "pinyin_raw": "duo",
+    "symbol": "sadel",
+    "initial": "d",
+    "initial_plats": "Dalahästens restaurang i Avesta",
+    "final": "uo",
+    "final_objekt": "ubåt"
+  },
+  {
+    "id": "da",
+    "pinyin_raw": "da",
+    "symbol": "borr",
+    "initial": "d",
+    "initial_plats": "Dalahästens restaurang i Avesta",
+    "final": "a",
+    "final_objekt": "tand"
+  },
+  {
+    "id": "ji",
+    "pinyin_raw": "ji",
+    "symbol": "kudde",
+    "initial": "j",
+    "initial_plats": "Jan och Warjas hus i Örebro",
+    "final": "i",
+    "final_objekt": "flugsvamp",
+    "uppkomst": "I en utdragssäng finns en kudde som är stoppad med svamp"
+  },
+  {
+    "id": "sui",
+    "pinyin_raw": "sui",
+    "symbol": "änglaspel",
+    "initial": "s",
+    "initial_plats": "Simrishamnsvägen i Björkhagen",
+    "final": "ui",
+    "final_objekt": "huvudledsskylt",
+    "uppkomst": "I hallen finns vägskylten varning för korsning — den snurrar runt som ett änglaspel"
+  },
+  {
+    "id": "jiao",
+    "pinyin_raw": "jiao",
+    "symbol": "groda",
+    "initial": "j",
+    "initial_plats": "Jan och Warjas hus i Örebro",
+    "final": "iao",
+    "final_objekt": "gås",
+    "uppkomst": "En gås kommer in i vardagsrummet med en groda i munnen"
+  },
+  {
+    "id": "zhu",
+    "pinyin_raw": "zhu",
+    "symbol": "hundkoja",
+    "initial": "zh",
+    "initial_plats": "Kinarestaurangen på Slaggatan i Falun",
+    "final": "u",
+    "final_objekt": "varg"
+  },
+  {
+    "id": "na",
+    "pinyin_raw": "na",
+    "symbol": "fontänstråle",
+    "initial": "n",
+    "initial_plats": "Näsbydalsskolan i Täby",
+    "final": "a",
+    "final_objekt": "tand"
+  },
+  {
+    "id": "zhong",
+    "pinyin_raw": "zhong",
+    "symbol": "porslinsskärva",
+    "initial": "zh",
+    "initial_plats": "Kinarestaurangen på Slaggatan i Falun",
+    "final": "ong",
+    "final_objekt": "hovtång"
+  },
+  {
+    "id": "guo",
+    "pinyin_raw": "guo",
+    "symbol": "karta",
+    "initial": "g",
+    "initial_plats": "Rättviks meditationscentrum",
+    "final": "uo",
+    "final_objekt": "ubåt"
+  },
+  {
+    "id": "bei",
+    "pinyin_raw": "bei",
+    "symbol": "visselpipa",
+    "initial": "b",
+    "initial_plats": "Badhuset i Hedemora",
+    "final": "ei",
+    "final_objekt": "stoppskylt"
+  },
+  {
+    "id": "jing",
+    "pinyin_raw": "jing",
+    "symbol": "tandborste",
+    "initial": "j",
+    "initial_plats": "Jan och Warjas hus i Örebro",
+    "final": "ing",
+    "final_objekt": "Ingrid"
+  },
+  {
+    "id": "zhe",
+    "pinyin_raw": "zhe",
+    "symbol": "trumpet",
+    "initial": "zh",
+    "initial_plats": "Kinarestaurangen på Slaggatan i Falun",
+    "final": "e",
+    "final_objekt": "elefant"
+  },
+  {
+    "id": "dui",
+    "pinyin_raw": "dui",
+    "symbol": "pil",
+    "initial": "d",
+    "initial_plats": "Dalahästens restaurang i Avesta",
+    "final": "ui",
+    "final_objekt": "korsningsvägskylt",
+    "uppkomst": "Vid dalhästen fövandlas en korsningsskylt som skjuts mot dalahästen"
+  }
+]
